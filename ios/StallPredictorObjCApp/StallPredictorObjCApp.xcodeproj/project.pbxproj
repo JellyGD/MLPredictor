@@ -1,0 +1,447 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		012D716870923A1A298BD191 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 31830E3EDA2ABDD9987A6B62 /* main.m */; };
+		23F23ED65C037C9EFCB80DDD /* StallPredictor.mlmodelc in Resources */ = {isa = PBXBuildFile; fileRef = 591E097FDA680E0C995ABE07 /* StallPredictor.mlmodelc */; };
+		41916D7F51F375A8A06C033A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 315CAD7C8AE1D9E1A948531A /* AppDelegate.m */; };
+		6ADD17B085FF20AA8C213637 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 251D39247919160CAA99D7FB /* SceneDelegate.m */; };
+		802EFEA73E9A1F1B08E09802 /* StallPredictorRunner.m in Sources */ = {isa = PBXBuildFile; fileRef = AEAA7D0955CB724D9C25D0FA /* StallPredictorRunner.m */; };
+		8FB0ACB053741C2622C6C41C /* StallPredictorRunnerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 269FBE682BBAD575CD7A06FD /* StallPredictorRunnerTests.m */; };
+		B2D00C1F7199EBFA4FCFBAE6 /* StallPredictor.mlmodelc in Resources */ = {isa = PBXBuildFile; fileRef = 591E097FDA680E0C995ABE07 /* StallPredictor.mlmodelc */; };
+		D186D022AD406D5AEA606FD6 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = CB2E3E672C895D095FDF9CFF /* ViewController.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		17CB57BABABA1A484A325B21 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 012E3984766E6698BD0EA649 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 30ECC91F165D5F520E9E1C18;
+			remoteInfo = StallPredictorObjCApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0D845F994F7EE2AF426626DA /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		251D39247919160CAA99D7FB /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		269FBE682BBAD575CD7A06FD /* StallPredictorRunnerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = StallPredictorRunnerTests.m; sourceTree = "<group>"; };
+		315CAD7C8AE1D9E1A948531A /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		31830E3EDA2ABDD9987A6B62 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		45E887B17DB23EC19D78DA95 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		591E097FDA680E0C995ABE07 /* StallPredictor.mlmodelc */ = {isa = PBXFileReference; lastKnownFileType = folder; name = StallPredictor.mlmodelc; path = Resources/StallPredictor.mlmodelc; sourceTree = SOURCE_ROOT; };
+		61D3811B9E0C422B0896DE2E /* StallPredictorObjCApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StallPredictorObjCApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7452CD0948E3168ADC658015 /* StallPredictorRunner.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StallPredictorRunner.h; sourceTree = "<group>"; };
+		7EAF98D2458CC2AB9BEEAB77 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		AEAA7D0955CB724D9C25D0FA /* StallPredictorRunner.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = StallPredictorRunner.m; sourceTree = "<group>"; };
+		B1B0A2447D85992929A0FA99 /* StallPredictorObjCAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StallPredictorObjCAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB2E3E672C895D095FDF9CFF /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		975C15EB455716C04102C92E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				61D3811B9E0C422B0896DE2E /* StallPredictorObjCApp.app */,
+				B1B0A2447D85992929A0FA99 /* StallPredictorObjCAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A190D63963A38DF84A56349F /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				269FBE682BBAD575CD7A06FD /* StallPredictorRunnerTests.m */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		ACBDEEDB6693467926A9F665 = {
+			isa = PBXGroup;
+			children = (
+				591E097FDA680E0C995ABE07 /* StallPredictor.mlmodelc */,
+				D5108773D49EF23D9290E504 /* Sources */,
+				A190D63963A38DF84A56349F /* Tests */,
+				975C15EB455716C04102C92E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D5108773D49EF23D9290E504 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7EAF98D2458CC2AB9BEEAB77 /* AppDelegate.h */,
+				315CAD7C8AE1D9E1A948531A /* AppDelegate.m */,
+				31830E3EDA2ABDD9987A6B62 /* main.m */,
+				45E887B17DB23EC19D78DA95 /* SceneDelegate.h */,
+				251D39247919160CAA99D7FB /* SceneDelegate.m */,
+				7452CD0948E3168ADC658015 /* StallPredictorRunner.h */,
+				AEAA7D0955CB724D9C25D0FA /* StallPredictorRunner.m */,
+				0D845F994F7EE2AF426626DA /* ViewController.h */,
+				CB2E3E672C895D095FDF9CFF /* ViewController.m */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		066086CBB4F6881CC91F3E29 /* StallPredictorObjCAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51A53F2C4C892DAC2066558C /* Build configuration list for PBXNativeTarget "StallPredictorObjCAppTests" */;
+			buildPhases = (
+				04BB6D2BE786DD259DB53AD1 /* Sources */,
+				40C3AFB2153D800FA4B0A442 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88B62D84DEC9BEFCB356246A /* PBXTargetDependency */,
+			);
+			name = StallPredictorObjCAppTests;
+			packageProductDependencies = (
+			);
+			productName = StallPredictorObjCAppTests;
+			productReference = B1B0A2447D85992929A0FA99 /* StallPredictorObjCAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		30ECC91F165D5F520E9E1C18 /* StallPredictorObjCApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D498ADFFD26F15F6B61E9B78 /* Build configuration list for PBXNativeTarget "StallPredictorObjCApp" */;
+			buildPhases = (
+				55BF740B792F330B85E9BFA0 /* Sources */,
+				EBCEB3C37F2BCA66AEB4EAC2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StallPredictorObjCApp;
+			packageProductDependencies = (
+			);
+			productName = StallPredictorObjCApp;
+			productReference = 61D3811B9E0C422B0896DE2E /* StallPredictorObjCApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		012E3984766E6698BD0EA649 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					30ECC91F165D5F520E9E1C18 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 574B9CD0B391D1C0B8B960A9 /* Build configuration list for PBXProject "StallPredictorObjCApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ACBDEEDB6693467926A9F665;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 975C15EB455716C04102C92E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				30ECC91F165D5F520E9E1C18 /* StallPredictorObjCApp */,
+				066086CBB4F6881CC91F3E29 /* StallPredictorObjCAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		40C3AFB2153D800FA4B0A442 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23F23ED65C037C9EFCB80DDD /* StallPredictor.mlmodelc in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBCEB3C37F2BCA66AEB4EAC2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2D00C1F7199EBFA4FCFBAE6 /* StallPredictor.mlmodelc in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		04BB6D2BE786DD259DB53AD1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FB0ACB053741C2622C6C41C /* StallPredictorRunnerTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		55BF740B792F330B85E9BFA0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41916D7F51F375A8A06C033A /* AppDelegate.m in Sources */,
+				6ADD17B085FF20AA8C213637 /* SceneDelegate.m in Sources */,
+				802EFEA73E9A1F1B08E09802 /* StallPredictorRunner.m in Sources */,
+				D186D022AD406D5AEA606FD6 /* ViewController.m in Sources */,
+				012D716870923A1A298BD191 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		88B62D84DEC9BEFCB356246A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 30ECC91F165D5F520E9E1C18 /* StallPredictorObjCApp */;
+			targetProxy = 17CB57BABABA1A484A325B21 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2CD6A2B0B28AF522A8415726 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = B7ZP375DX8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.StallPredictorObjCApp;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4664853A90BAFEF8D939E23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4CAB31FB9BECA4CCAC64DA00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = B7ZP375DX8;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.StallPredictorObjCAppTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StallPredictorObjCApp.app/StallPredictorObjCApp";
+			};
+			name = Release;
+		};
+		A86602A51F99FB95B721AF36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A9FDB757B21ED860E9489D9B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = B7ZP375DX8;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.StallPredictorObjCAppTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StallPredictorObjCApp.app/StallPredictorObjCApp";
+			};
+			name = Debug;
+		};
+		C6245A7C05A8AF233FCF9105 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = B7ZP375DX8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.StallPredictorObjCApp;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		51A53F2C4C892DAC2066558C /* Build configuration list for PBXNativeTarget "StallPredictorObjCAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9FDB757B21ED860E9489D9B /* Debug */,
+				4CAB31FB9BECA4CCAC64DA00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		574B9CD0B391D1C0B8B960A9 /* Build configuration list for PBXProject "StallPredictorObjCApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A86602A51F99FB95B721AF36 /* Debug */,
+				4664853A90BAFEF8D939E23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D498ADFFD26F15F6B61E9B78 /* Build configuration list for PBXNativeTarget "StallPredictorObjCApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CD6A2B0B28AF522A8415726 /* Debug */,
+				C6245A7C05A8AF233FCF9105 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 012E3984766E6698BD0EA649 /* Project object */;
+}

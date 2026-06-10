@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+.venv312/
+__pycache__/
+.pytest_cache/
+*.pyc
+build/
+*.egg-info/
+*.xcuserstate
+xcuserdata/
+data/
+live_netflix_database/
+outputs/
+*.onnx
+*.mlmodel
+*.mlpackage/
+*.tflite

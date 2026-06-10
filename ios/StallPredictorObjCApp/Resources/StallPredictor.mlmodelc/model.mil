@@ -1,0 +1,47 @@
+program(1.0)
+[buildInfo = dict<tensor<string, []>, tensor<string, []>>({{"coremlc-component-MIL", "3520.4.1"}, {"coremlc-version", "3520.5.1"}, {"coremltools-component-torch", "2.12.0"}, {"coremltools-source-dialect", "TorchScript"}, {"coremltools-version", "9.0"}})]
+{
+    func main<ios16>(tensor<fp32, [1, 6, 4]> features) {
+            tensor<fp32, [1, 1, 4]> model_feature_mean = const()[name = tensor<string, []>("model_feature_mean"), val = tensor<fp32, [1, 1, 4]>([[[0x1.1b9952p+23, 0x1.2d67f6p+44, 0x1.ec0486p+3, 0x1.73f13ep+21]]])];
+            tensor<fp32, [1]> model_model_classifier_bias = const()[name = tensor<string, []>("model_model_classifier_bias"), val = tensor<fp32, [1]>([-0x1.e38c5cp-5])];
+            tensor<fp32, [1, 64]> model_model_classifier_weight = const()[name = tensor<string, []>("model_model_classifier_weight"), val = tensor<fp32, [1, 64]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(64)))];
+            tensor<fp32, [1, 6, 4]> var_18 = sub(x = features, y = model_feature_mean)[name = tensor<string, []>("op_18")];
+            tensor<fp32, [1, 1, 4]> _inversed_input_1_y_0 = const()[name = tensor<string, []>("_inversed_input_1_y_0"), val = tensor<fp32, [1, 1, 4]>([[[0x1.ea0576p-23, 0x1.6dafcep-46, 0x1.3c4bcp-1, 0x1.02f6dep-21]]])];
+            tensor<fp32, [1, 6, 4]> _inversed_input_1 = mul(x = var_18, y = _inversed_input_1_y_0)[name = tensor<string, []>("_inversed_input_1")];
+            tensor<int32, [3]> input_1_batch_first_transpose_perm_0 = const()[name = tensor<string, []>("input_1_batch_first_transpose_perm_0"), val = tensor<int32, [3]>([1, 0, 2])];
+            tensor<fp32, [256]> concat_0 = const()[name = tensor<string, []>("concat_0"), val = tensor<fp32, [256]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(384)))];
+            tensor<fp32, [256, 4]> concat_1 = const()[name = tensor<string, []>("concat_1"), val = tensor<fp32, [256, 4]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(1472)))];
+            tensor<fp32, [256, 64]> concat_2 = const()[name = tensor<string, []>("concat_2"), val = tensor<fp32, [256, 64]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(5632)))];
+            tensor<fp32, [1, 64]> output_lstm_layer_0_lstm_h0_squeeze = const()[name = tensor<string, []>("output_lstm_layer_0_lstm_h0_squeeze"), val = tensor<fp32, [1, 64]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(71232)))];
+            tensor<fp32, [1, 64]> output_lstm_layer_0_lstm_c0_squeeze = const()[name = tensor<string, []>("output_lstm_layer_0_lstm_c0_squeeze"), val = tensor<fp32, [1, 64]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(71552)))];
+            tensor<string, []> output_lstm_layer_0_direction_0 = const()[name = tensor<string, []>("output_lstm_layer_0_direction_0"), val = tensor<string, []>("forward")];
+            tensor<bool, []> output_lstm_layer_0_output_sequence_0 = const()[name = tensor<string, []>("output_lstm_layer_0_output_sequence_0"), val = tensor<bool, []>(true)];
+            tensor<string, []> output_lstm_layer_0_recurrent_activation_0 = const()[name = tensor<string, []>("output_lstm_layer_0_recurrent_activation_0"), val = tensor<string, []>("sigmoid")];
+            tensor<string, []> output_lstm_layer_0_cell_activation_0 = const()[name = tensor<string, []>("output_lstm_layer_0_cell_activation_0"), val = tensor<string, []>("tanh")];
+            tensor<string, []> output_lstm_layer_0_activation_0 = const()[name = tensor<string, []>("output_lstm_layer_0_activation_0"), val = tensor<string, []>("tanh")];
+            tensor<fp32, [6, 1, 4]> input_1_batch_first_transpose = transpose(perm = input_1_batch_first_transpose_perm_0, x = _inversed_input_1)[name = tensor<string, []>("transpose_1")];
+            tensor<fp32, [6, 1, 64]> output_lstm_layer_0_0, tensor<fp32, [1, 64]> output_lstm_layer_0_1, tensor<fp32, [1, 64]> output_lstm_layer_0_2 = lstm(activation = output_lstm_layer_0_activation_0, bias = concat_0, cell_activation = output_lstm_layer_0_cell_activation_0, direction = output_lstm_layer_0_direction_0, initial_c = output_lstm_layer_0_lstm_c0_squeeze, initial_h = output_lstm_layer_0_lstm_h0_squeeze, output_sequence = output_lstm_layer_0_output_sequence_0, recurrent_activation = output_lstm_layer_0_recurrent_activation_0, weight_hh = concat_2, weight_ih = concat_1, x = input_1_batch_first_transpose)[name = tensor<string, []>("output_lstm_layer_0")];
+            tensor<fp32, [256]> concat_3 = const()[name = tensor<string, []>("concat_3"), val = tensor<fp32, [256]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(71872)))];
+            tensor<fp32, [256, 64]> concat_4 = const()[name = tensor<string, []>("concat_4"), val = tensor<fp32, [256, 64]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(72960)))];
+            tensor<fp32, [256, 64]> concat_5 = const()[name = tensor<string, []>("concat_5"), val = tensor<fp32, [256, 64]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(138560)))];
+            tensor<fp32, [1, 64]> output_batch_first_lstm_h0_squeeze = const()[name = tensor<string, []>("output_batch_first_lstm_h0_squeeze"), val = tensor<fp32, [1, 64]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(204160)))];
+            tensor<fp32, [1, 64]> output_batch_first_lstm_c0_squeeze = const()[name = tensor<string, []>("output_batch_first_lstm_c0_squeeze"), val = tensor<fp32, [1, 64]>(BLOBFILE(path = tensor<string, []>("@model_path/weights/weight.bin"), offset = tensor<uint64, []>(204480)))];
+            tensor<string, []> output_batch_first_direction_0 = const()[name = tensor<string, []>("output_batch_first_direction_0"), val = tensor<string, []>("forward")];
+            tensor<bool, []> output_batch_first_output_sequence_0 = const()[name = tensor<string, []>("output_batch_first_output_sequence_0"), val = tensor<bool, []>(true)];
+            tensor<string, []> output_batch_first_recurrent_activation_0 = const()[name = tensor<string, []>("output_batch_first_recurrent_activation_0"), val = tensor<string, []>("sigmoid")];
+            tensor<string, []> output_batch_first_cell_activation_0 = const()[name = tensor<string, []>("output_batch_first_cell_activation_0"), val = tensor<string, []>("tanh")];
+            tensor<string, []> output_batch_first_activation_0 = const()[name = tensor<string, []>("output_batch_first_activation_0"), val = tensor<string, []>("tanh")];
+            tensor<fp32, [6, 1, 64]> output_batch_first_0, tensor<fp32, [1, 64]> output_batch_first_1, tensor<fp32, [1, 64]> output_batch_first_2 = lstm(activation = output_batch_first_activation_0, bias = concat_3, cell_activation = output_batch_first_cell_activation_0, direction = output_batch_first_direction_0, initial_c = output_batch_first_lstm_c0_squeeze, initial_h = output_batch_first_lstm_h0_squeeze, output_sequence = output_batch_first_output_sequence_0, recurrent_activation = output_batch_first_recurrent_activation_0, weight_hh = concat_5, weight_ih = concat_4, x = output_lstm_layer_0_0)[name = tensor<string, []>("output_batch_first")];
+            tensor<int32, [3]> output_perm_0 = const()[name = tensor<string, []>("output_perm_0"), val = tensor<int32, [3]>([1, 0, 2])];
+            tensor<int32, [3]> var_41_begin_0 = const()[name = tensor<string, []>("op_41_begin_0"), val = tensor<int32, [3]>([0, -1, 0])];
+            tensor<int32, [3]> var_41_end_0 = const()[name = tensor<string, []>("op_41_end_0"), val = tensor<int32, [3]>([1, 6, 64])];
+            tensor<bool, [3]> var_41_end_mask_0 = const()[name = tensor<string, []>("op_41_end_mask_0"), val = tensor<bool, [3]>([true, true, true])];
+            tensor<bool, [3]> var_41_squeeze_mask_0 = const()[name = tensor<string, []>("op_41_squeeze_mask_0"), val = tensor<bool, [3]>([false, true, false])];
+            tensor<fp32, [1, 6, 64]> output = transpose(perm = output_perm_0, x = output_batch_first_0)[name = tensor<string, []>("transpose_0")];
+            tensor<fp32, [1, 64]> var_41 = slice_by_index(begin = var_41_begin_0, end = var_41_end_0, end_mask = var_41_end_mask_0, squeeze_mask = var_41_squeeze_mask_0, x = output)[name = tensor<string, []>("op_41")];
+            tensor<fp32, [1, 1]> var_45 = linear(bias = model_model_classifier_bias, weight = model_model_classifier_weight, x = var_41)[name = tensor<string, []>("linear_0")];
+            tensor<int32, [1]> var_46_axes_0 = const()[name = tensor<string, []>("op_46_axes_0"), val = tensor<int32, [1]>([-1])];
+            tensor<fp32, [1]> var_46 = squeeze(axes = var_46_axes_0, x = var_45)[name = tensor<string, []>("op_46")];
+            tensor<fp32, [1]> stall_probability = sigmoid(x = var_46)[name = tensor<string, []>("op_47")];
+        } -> (stall_probability);
+}

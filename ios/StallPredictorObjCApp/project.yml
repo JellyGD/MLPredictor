@@ -1,0 +1,52 @@
+name: StallPredictorObjCApp
+options:
+  bundleIdPrefix: com.local
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+targets:
+  StallPredictorObjCApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources/StallPredictor.mlmodelc
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.StallPredictorObjCApp
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+  StallPredictorObjCAppTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+      - path: Resources/StallPredictor.mlmodelc
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - target: StallPredictorObjCApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.StallPredictorObjCAppTests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  StallPredictorObjCApp:
+    build:
+      targets:
+        StallPredictorObjCApp: all
+        StallPredictorObjCAppTests: [test]
+    test:
+      targets:
+        - StallPredictorObjCAppTests
+    run:
+      config: Debug
